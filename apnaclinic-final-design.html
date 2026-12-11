@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0878e8">
+<title>ApnaClinic | Your Health, Our Priority</title>
+<style>
+:root{--navy:#062b59;--blue:#0878e8;--sky:#45b5ff;--pale:#eaf5ff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--navy);background:#f7fbff}
+header{height:104px;background:#fff;display:flex;align-items:center;justify-content:space-between;padding:12px clamp(18px,5vw,64px);box-shadow:0 2px 14px #062b5910;position:relative;z-index:2}
+.brand{display:flex;align-items:center;gap:15px;text-decoration:none;color:var(--navy)}
+.brand svg{width:68px;height:68px;flex-shrink:0}
+.brand-name{font-size:clamp(27px,4vw,44px);font-weight:800;letter-spacing:-1.8px;line-height:1}
+.brand-name span{color:var(--blue)}
+.tagline{font-size:clamp(13px,1.8vw,19px);color:#345477;margin-top:7px}
+nav{display:flex;align-items:center;gap:23px}
+nav a{font-size:14px;font-weight:700;color:var(--navy);text-decoration:none}
+nav a:hover{color:var(--blue)}
+nav .nav-cta{background:var(--blue);color:#fff;padding:12px 18px;border-radius:25px}
+.menu{display:none;border:0;border-radius:12px;background:var(--pale);color:var(--navy);font-size:25px;padding:9px 14px}
+.hero{background:linear-gradient(125deg,#f1f9ff 0%,#d9efff 58%,#c2e4ff 100%);padding:66px clamp(22px,6vw,80px) 76px;position:relative;overflow:hidden}
+.hero:after{content:"+";position:absolute;right:7%;top:12%;font-size:145px;color:#69bdff35;font-weight:300}
+.hero-inner{max-width:1200px;margin:auto;position:relative;z-index:1}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;border:2px solid #65bdff;border-radius:30px;padding:10px 19px;font-weight:700;color:#06458c;background:#ffffff75;font-size:15px}
+.eyebrow-mark{width:28px;height:28px;border-radius:8px;background:var(--blue);color:white;display:grid;place-items:center}
+h1{font-size:clamp(42px,7vw,76px);line-height:1.05;letter-spacing:-2.5px;max-width:850px;margin:34px 0 20px;color:var(--navy)}
+h1 span{color:var(--blue)}
+.hero p{font-size:clamp(17px,2.2vw,23px);line-height:1.55;color:#29496f;max-width:790px;margin:0 0 30px}
+.actions{display:flex;flex-wrap:wrap;gap:15px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;text-decoration:none;border-radius:40px;padding:17px 27px;font-size:18px;font-weight:700;min-width:245px}
+.btn-primary{background:var(--blue);color:#fff;box-shadow:0 8px 18px #0878e833}
+.btn-secondary{border:2px solid var(--blue);color:var(--blue);background:#ffffffd9}
+.btn:hover{transform:translateY(-1px)}
+.wave{height:34px;background:linear-gradient(170deg,#c2e4ff 0 48%,#2d9ff1 49% 68%,#0878e8 69%);clip-path:polygon(0 30%,40% 100%,100% 0,100% 100%,0 100%)}
+.benefits{max-width:1120px;margin:-2px auto 0;padding:28px 22px;background:#fff;border:1px solid #e5f1fc;border-radius:25px;box-shadow:0 15px 38px #0a57951a;display:grid;grid-template-columns:repeat(4,1fr)}
+.benefit{text-align:center;padding:8px 15px;border-right:1px solid #d9eafa}
+.benefit:last-child{border:0}
+.icon{width:70px;height:70px;border-radius:50%;background:var(--blue);color:white;display:grid;place-items:center;margin:0 auto 15px;font-size:31px}
+.benefit h2{font-size:18px;margin:0 0 8px}
+.benefit p{font-size:14px;line-height:1.45;color:#536c8a;margin:0}
+.content{max-width:900px;margin:70px auto;padding:0 22px;text-align:center}
+.content h2{font-size:32px;margin:0 0 12px}
+.content p{color:#536c8a;line-height:1.7;font-size:16px}
+footer{background:var(--navy);color:#eaf5ff;text-align:center;padding:25px 16px;margin-top:70px;font-size:14px}
+@media(max-width:850px){header{height:88px}.brand svg{width:58px;height:58px}nav{display:none;position:absolute;top:88px;left:0;right:0;background:#fff;padding:12px 24px 22px;box-shadow:0 12px 18px #062b591a;flex-direction:column;align-items:stretch;gap:0}nav.open{display:flex}nav a{padding:13px 5px}.menu{display:block}.benefits{margin:0 14px;grid-template-columns:repeat(2,1fr);gap:0}.benefit{padding:20px 10px;border-bottom:1px solid #d9eafa}.benefit:nth-child(2){border-right:0}.benefit:nth-child(3),.benefit:nth-child(4){border-bottom:0}}
+@media(max-width:520px){header{padding:10px 15px}.brand{gap:9px}.brand svg{width:49px;height:49px}.brand-name{font-size:27px}.tagline{font-size:12px;margin-top:4px}.hero{padding:48px 20px 52px}.eyebrow{font-size:12px;padding:8px 12px}h1{font-size:43px;letter-spacing:-1.5px;margin:27px 0 17px}.hero p{font-size:16px}.actions{display:grid}.btn{width:100%;min-width:0;font-size:16px;padding:15px 18px}.benefits{padding:15px 8px;border-radius:18px}.icon{width:57px;height:57px;font-size:25px}.benefit h2{font-size:15px}.benefit p{font-size:12px}.content{margin:48px auto}.content h2{font-size:27px}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="#home" aria-label="ApnaClinic home">
+<svg viewBox="0 0 100 100" aria-hidden="true">
+<defs><linearGradient id="heartBlue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#168fff"/><stop offset="1" stop-color="#0870dc"/></linearGradient></defs>
+<path d="M50 89S7 61 7 32C7 9 36 1 50 23 64 1 93 9 93 32 93 61 50 89 50 89Z" fill="url(#heartBlue)"/>
+<path d="M14 50h18l8-15 8 31 9-23 7 12h12" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M68 18v22M57 29h22" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+</svg>
+<div><div class="brand-name">Apna<span>Clinic</span></div><div class="tagline">Your Health, Our Priority</div></div>
+</a>
+<button class="menu" aria-label="Open navigation" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+<nav><a href="#home">Home</a><a href="#services">Services</a><a href="#appointment">Book Appointment</a><a href="#about">About Us</a><a class="nav-cta" href="#appointment">Patient Login</a></nav>
+</header>
+<main id="home">
+<section class="hero">
+<div class="hero-inner">
+<div class="eyebrow"><span class="eyebrow-mark">✓</span> Smart Healthcare for a Healthier Life</div>
+<h1>Consult Expert<br>Doctors <span>Online</span></h1>
+<p>Book appointments, get professional advice, and take care of your health — anytime, anywhere.</p>
+<div class="actions"><a class="btn btn-primary" href="#appointment">▦ &nbsp; Book Appointment &nbsp; →</a><a class="btn btn-secondary" href="#services">♙ &nbsp; Find a Doctor</a></div>
+</div>
+</section>
+<div class="wave"></div>
+<section class="benefits" id="services">
+<div class="benefit"><div class="icon">♟</div><h2>Expert Doctors</h2><p>Qualified &amp; Experienced</p></div>
+<div class="benefit"><div class="icon">◷</div><h2>Easy Booking</h2><p>Quick &amp; Hassle Free</p></div>
+<div class="benefit"><div class="icon">✓</div><h2>Secure &amp; Private</h2><p>Your Data is Safe</p></div>
+<div class="benefit"><div class="icon">♡</div><h2>Better Health</h2><p>A Healthier Tomorrow</p></div>
+</section>
+<section class="content" id="appointment"><h2>Book an Appointment</h2><p>Online appointment booking will be activated when the clinic booking system is connected.</p><a class="btn btn-primary" href="#appointment">Appointment Booking</a></section>
+<section class="content" id="about"><h2>About ApnaClinic</h2><p>ApnaClinic is a planned multi-doctor appointment and consultation platform.</p></section>
+</main>
+<footer>ApnaClinic · Your Health, Our Priority</footer>
+</body>
+</html>
